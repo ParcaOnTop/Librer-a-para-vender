@@ -111,7 +111,7 @@ e.ClipsDescendants = true
 e.Position = UDim2.new(0, 20, 0, 20)
 e.Selectable = true
 e.Size = UDim2.new(0, 200, 0, 200)
-e.Image = "rbxassetid://83560333214603"
+e.Image = "rbxassetid://128650766726722"
 e.ImageColor3 = Color3.new(1, 1, 1)
 e.ImageTransparency = 0
 e.ScaleType = Enum.ScaleType.Stretch
@@ -1025,7 +1025,7 @@ function bd:AddWindow(bi, bj)
     e:FindFirstChild("Title").Text = bi
     e.Size = UDim2.new(0, bj.min_size.X, 0, bj.min_size.Y)
     e.ZIndex = e.ZIndex + bc * 10
-    e.Image = "rbxassetid://83560333214603"
+    e.Image = "rbxassetid://128650766726722"
     e.ImageColor3 = Color3.new(1, 1, 1)
     e.ImageTransparency = bj.background_transparency
     do
